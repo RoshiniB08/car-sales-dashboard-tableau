@@ -175,10 +175,9 @@ The workbook also includes three additional single-purpose dashboards (KPI-only,
 ```
 interactive-sales-dashboard-tableau/
 ├── README.md
-├── images/
-│   ├── dashboard.png
-│   ├── kpi.png
-│   └── overview.png
+├── dashboard.png
+├── kpi.png
+├── map.png
 └── LICENSE
 ```
 
